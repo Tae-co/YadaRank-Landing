@@ -34,12 +34,19 @@ export default function Privacy() {
           <li style={styles.li}>Elo rating scores and ranking history</li>
           <li style={styles.li}>Room membership information</li>
         </ul>
+        <p style={styles.p}>We also record how the app is used, including before you sign in (for example, when you open an invite link). Each record contains:</p>
+        <ul style={styles.ul}>
+          <li style={styles.li}><strong>The action and time</strong> — such as opening the app, starting to sign in, creating or joining a group, opening a score sheet, submitting a match, or sharing an invite, with related details such as which group or game it concerned</li>
+          <li style={styles.li}><strong>Identifiers</strong> — your internal member number if you are signed in, a random ID created by the app and stored on your device, and a random session ID</li>
+          <li style={styles.li}><strong>App information</strong> — platform (iOS, Android, or web) and app version</li>
+        </ul>
 
         <h2 style={styles.h2}>2. How We Use Your Information</h2>
         <ul style={styles.ul}>
           <li style={styles.li}>To create and manage your account</li>
           <li style={styles.li}>To calculate and display player rankings</li>
           <li style={styles.li}>To show match history within your group</li>
+          <li style={styles.li}>To understand how the app is used and improve it, using the usage records described above. We store these records on our own service and do not use them for advertising</li>
         </ul>
         <p style={styles.p}>We do not sell or rent your name, email address, nickname, or profile picture, and we do not share them with advertisers. Data used to show ads is described in Section 4.</p>
 
@@ -69,6 +76,7 @@ export default function Privacy() {
 
         <h2 style={styles.h2}>5. Data Retention</h2>
         <p style={styles.p}>Your data is retained for as long as your account is active. You may request account deletion at any time by contacting us. Upon deletion, all personal information (name, email, nickname, profile picture), your scores and your ranking history will be permanently removed. To keep other players' scores unchanged, the results of games you played with others remain in their match history as an anonymous “Former member” that contains no personal information and can't be linked back to you. The same applies when you leave a group or community.</p>
+        <p style={styles.p}>App usage records are also kept after account deletion so that we can analyze overall usage. They do not contain your name, email, nickname, or profile picture, but they keep the internal member number and random ID described in Section 1. You can ask us to delete them by contacting us.</p>
 
         <h2 style={styles.h2}>6. Data Security</h2>
         <p style={styles.p}>We take reasonable measures to protect your information. However, no method of transmission over the internet is 100% secure.</p>

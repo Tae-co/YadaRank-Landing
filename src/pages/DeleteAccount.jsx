@@ -87,6 +87,7 @@ export default function DeleteAccount() {
 
         <h2 style={styles.h2}>What stays (anonymized)</h2>
         <p style={styles.p}>Rankings in a group are calculated from every game played together. To keep other players' scores unchanged, the results of games you played with others stay in their match history as an anonymous <strong>“Former member”</strong>. These records contain no name, email, nickname or profile picture and can't be linked back to you. The same applies when you leave a group or community.</p>
+        <p style={styles.p}>App usage records (such as when the app was opened) are also kept to analyze overall usage. They contain an internal member number and a random ID, but no name, email, nickname or profile picture. You can ask us to delete them by email.</p>
         <p style={styles.p}>Deletion is completed within <strong>30 days</strong> of your request.</p>
       </main>
       <Footer />
