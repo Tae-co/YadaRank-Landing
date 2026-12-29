@@ -83,6 +83,7 @@ export default function DeleteAccount() {
           <li style={styles.li}>Your nickname and account information</li>
           <li style={styles.li}>Your scores and ranking history</li>
           <li style={styles.li}>All group and community memberships</li>
+          <li style={styles.li}>App usage records linked to your account</li>
         </ul>
 
         <h2 style={styles.h2}>What stays (anonymized)</h2>
