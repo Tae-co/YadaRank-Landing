@@ -76,7 +76,7 @@ export default function Privacy() {
 
         <h2 style={styles.h2}>5. Data Retention</h2>
         <p style={styles.p}>Your data is retained for as long as your account is active. You may request account deletion at any time by contacting us. Upon deletion, all personal information (name, email, nickname, profile picture), your scores and your ranking history will be permanently removed. To keep other players' scores unchanged, the results of games you played with others remain in their match history as an anonymous “Former member” that contains no personal information and can't be linked back to you. The same applies when you leave a group or community.</p>
-        <p style={styles.p}>App usage records are also kept after account deletion so that we can analyze overall usage. They do not contain your name, email, nickname, or profile picture, but they keep the internal member number and random ID described in Section 1. You can ask us to delete them by contacting us.</p>
+        <p style={styles.p}>App usage records linked to your account are deleted as well, including records made on your device before you signed in. If the device was also used with another account, records made while signed out are kept because we cannot tell whose they are. We keep only a count of deleted accounts, with nothing that identifies you.</p>
 
         <h2 style={styles.h2}>6. Data Security</h2>
         <p style={styles.p}>We take reasonable measures to protect your information. However, no method of transmission over the internet is 100% secure.</p>
